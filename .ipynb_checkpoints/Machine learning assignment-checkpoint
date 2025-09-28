@@ -1,0 +1,74 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "82e4d347-1323-46b8-8ff0-a1d6841637ed",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Data Types Examples\n",
+    "\n",
+    "# Integer\n",
+    "my_int = 42\n",
+    "print(\"Integer:\", my_int)\n",
+    "\n",
+    "# Float\n",
+    "my_float = 3.14159\n",
+    "print(\"Float:\", my_float)\n",
+    "\n",
+    "# Complex\n",
+    "my_complex = 2 + 3j\n",
+    "print(\"Complex:\", my_complex)\n",
+    "\n",
+    "# String\n",
+    "my_string = \"Hello, World!\"\n",
+    "print(\"String:\", my_string)\n",
+    "\n",
+    "# Boolean\n",
+    "my_bool = True\n",
+    "print(\"Boolean:\", my_bool)\n",
+    "\n",
+    "\n",
+    "# Data Structures Examples\n",
+    "\n",
+    "# List\n",
+    "my_list = [1, 2, 3, 4, 5]\n",
+    "print(\"List:\", my_list)\n",
+    "\n",
+    "# Tuple \n",
+    "my_tuple = (10, 20, 30)\n",
+    "print(\"Tuple:\", my_tuple)\n",
+    "\n",
+    "# Set \n",
+    "my_set = {1, 2, 3, 3, 2}\n",
+    "print(\"Set:\", my_set)  \n",
+    "\n",
+    "# Dictionary (key-value pairs)\n",
+    "my_dict = {\"name\": \"Rasheed\", \"age\": 22, \"state\": \"Lagos\"}\n",
+    "print(\"Dictionary:\", my_dict)\n"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
